@@ -1,0 +1,108 @@
+.app-layout {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background-color: var(--color-surface);
+  padding: 24px;
+  flex-shrink: 0;
+}
+
+.page-container {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  color: var(--color-text-muted);
+}
+
+.app-header {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--color-surface);
+}
+
+.app-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.page-container main {
+  flex: 1;
+  padding: 32px;
+}
+
+.page-container main h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-container main p {
+  color: var(--color-text-muted);
+}
+
+.menu-toggle {
+  display: none;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  border: none;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .app-header {
+    padding: 16px 20px;
+  }
+
+  .page-container main {
+    padding: 20px;
+  }
+  
+  .menu-toggle {
+    display: block;
+  }
+
+  .sidebar-nav {
+    display: none;
+  }
+
+  .sidebar-nav.open {
+    display: block;
+  }
+}
+
