@@ -2,7 +2,7 @@
 # Professional Portfolio — Requirements Specification
 
 Author: Kemon Bynum
-Version: 1.0
+Version: 1.1
 Status: Approved
 
 ## 1. Project Overview
@@ -47,6 +47,9 @@ and professional experience.
 | FR-012 | Provide professional contact information and social links. | High |
 | FR-013 | Display project development status. | Medium |
 | FR-014 | Provide project search functionality. | Low |
+| FR-013 | Display project development status. | Medium |
+| FR-014 | Provide project search functionality. | Low |
+| FR-015 | The website shall allow visitors to switch between light and dark themes, with dark mode enabled by  default. | Medium |
 
 ## 4. Non-Functional Requirements
 
@@ -110,4 +113,5 @@ will be implemented in individual projects where needed.
 
 Requirements approved by: Kemon Bynum
 
-Associated GitHub Issue: #1
+- GitHub Issue #1: Initial requirements specification (v1.0).
+- GitHub Issue #5: Added theme switching requirement FR-015 (v1.1).
